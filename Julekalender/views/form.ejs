@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Admin</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--<link rel="stylesheet" href="css/style.css"><!---->
+</head>
+
+<body>
+    <form action="fileupload" method="post" enctype="multipart/form-data">
+        <p>Velg en fil å laste opp</p>
+        <input type="file" name="filetoupload"><br>
+        <p>Gi filen et nytt navn (filtype angis automatisk)</p>
+        <input type="text" name="refname"><br>
+        <p>Last opp filen til serveren</p>
+        <input type="submit">
+    </form><br><br>
+    <form action="download" method="post" enctype="multipart/form-data">
+        <p>Velg filen du vil laste ned</p>
+        <select name="field"><br>
+            <option value=''>--Select--</option>
+            <%  data.forEach(data => { %>
+            <option value=<%=data%>><%=data%></option>
+            <% }); %>
+        </select>
+        <p>Last ned filen</p>
+        <input type="submit">
+    </form><br><br>
+    <p>Legge til eller endre luke</p>
+    <form action="addtodb" method="post" enctype="multipart/form-data" id="Luke">
+        <input type="number" min="1" max="24" name="Date" placeholder="Dato" title="Integer mellom 1-24" required><br>
+        <input type="text" name="Title" placeholder="Tittel" required><br>
+        <select name="Img" required>
+            <option value=''>Lukebilde</option>
+            <%  data.forEach(data => { %>
+            <option value=<%=data%>><%=data%></option>
+            <% }); %>
+        </select><br>
+        <select name="files" required multiple>
+            <option value='' selected>Ingen Filer</option>
+            <%  data.forEach(data => { %>
+            <option value=<%=data%>><%=data%></option>
+            <% }); %>
+        </select><br>
+        <textarea id="textarea" name="Content" placeholder="Hovedinnholdet i luken" style="overflow: scroll;width: 500px;height: 250px;" form="Luke" required></textarea><br>
+        <input type="submit">
+    </form>
+    <script src="js/script.js" async defer></script>
+</body>
+
+</html>

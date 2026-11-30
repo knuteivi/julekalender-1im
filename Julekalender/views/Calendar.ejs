@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Knuts Kodekalender</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/julekalender-1im/Julekalender/Public/css/style.css" type="text/css">
+    <!---->
+</head>
+
+<body>
+
+    <div class="calendar-grid">
+        <div class="title">
+            <h1><span class="title-1">Knuts</span><span class="title-2">Kode-</span><span
+                    class="title-3">Kalender</span></h1>
+        </div>
+        <div class="day day-1">
+            <label>
+                <% if (data[0]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">1</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[0]) {%>
+                <div class="inside">
+                    <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[0].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=1"><%= data[0].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-2">
+            <label>
+                <% if (data[1]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">2</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[1]) {%>
+                <div class="inside">
+                    <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[1].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=2"><%= data[1].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-3">
+            <label>
+                <% if (data[2]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">3</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[2]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[2].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=3"><%= data[2].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-4">
+            <label>
+                <% if (data[3]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">4</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[3]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[3].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=4"><%= data[3].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-5">
+            <label>
+                <% if (data[4]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">5</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[4]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[4].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=5"><%= data[4].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-6">
+            <label>
+                <% if (data[5]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">6</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[5]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[5].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=6"><%= data[5].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-7">
+            <label>
+                <% if (data[6]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">7</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[6]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[6].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=7"><%= data[6].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-8">
+            <label>
+                <% if (data[7]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">8</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[7]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[7].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=8"><%= data[7].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-9">
+            <label>
+                <% if (data[8]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">9</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[8]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[8].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=9"><%= data[8].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-10">
+            <label>
+                <% if (data[9]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">10</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[9]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[9].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=10"><%= data[9].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-11">
+            <label>
+                <% if (data[10]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">11</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[10]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[10].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=11"><%= data[10].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-12">
+            <label>
+                <% if (data[11]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">12</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[11]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[11].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=12"><%= data[11].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-13">
+            <label>
+                <% if (data[12]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">13</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[12]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[12].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=13"><%= data[12].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-14">
+            <label>
+                <% if (data[13]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">14</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[13]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[13].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=14"><%= data[13].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-15">
+            <label>
+                <% if (data[14]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">15</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[14]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[14].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=15"><%= data[14].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-16">
+            <label>
+                <% if (data[15]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">16</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[15]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[15].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=16"><%= data[15].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-17">
+            <label>
+                <% if (data[16]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">17</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[16]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[16].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=17"><%= data[16].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-18">
+            <label>
+                <% if (data[17]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">18</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[17]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[17].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=18"><%= data[17].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-19">
+            <label>
+                <% if (data[18]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">19</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[18]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[18].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=19"><%= data[18].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-20">
+            <label>
+                <% if (data[19]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">20</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[19]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[19].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=20"><%= data[19].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-21">
+            <label>
+                <% if (data[20]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">21</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[20]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[20].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=21"><%= data[20].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-22">
+            <label>
+                <% if (data[21]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">22</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[21]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[21].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=22"><%= data[21].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-23">
+            <label>
+                <% if (data[22]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">23</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[22]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[22].Bilde%>" width="120px" height="120px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=23"><%= data[22].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+        <div class="day day-24">
+            <label>
+                <% if (data[23]) {%><input type="checkbox"><% } %>
+                <div class="door">
+                    <div class="front">24</div>
+                    <div class="back"></div>
+                </div>
+                <% if (data[23]) {%>
+                <div class="inside">
+                     <img src="/julekalender-1im/Julekalender/Public/uploaded/<%= data[23].Bilde%>" width="272px" height="256px">
+                </div>
+                <div class="title-container"><a href="/julekalender-1im/Luke?nr=24"><%= data[23].Tittel%></a>
+                </div>
+                <% } %>
+            </label>
+        </div>
+    </div>
+    <footer>
+        <div><span class="footer-info">i</span>
+          <div>Kodet av <a href="/julekalender-1im/AboutMe">Snorre Soknes Forbregd</a><br>
+              Design laget av <a href="https://twitter.com/FullStackMaker" target="_blank">@FullStackMaker</a></div>
+        </div>
+      </footer>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Knuts Kodekalender</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/julekalender-1im/Julekalender/Public/css/style.css">
+    <!---->
+</head>
+
+<body>
+
+        <div id="title">
+            <h1><span id="title-1">Knuts</span><br><span id="title-2">Kode-</span><span
+                    id="title-3">Kalender</span></h1>
+        </div>
+
+    <div id="MainDiv">
+        Luke nummer <%=data.dato%><br>
+        <img style="max-height: 200px;" alt="<%=data.Bilde%>" src=Julekalender/Public/uploaded/<%=data.Bilde%>><br>
+        <h2><%=data.Tittel%></h2><br>
+        <%-data.Innhold%><br>
+        <% data.Filnavn.split(",").forEach(fil => { if (fil == '') return;%>
+        <a href="Julekalender/Public/uploaded/<%=fil%>" download="<%=fil%>"><input type="button" value="<%=fil%>"></a>
+        <%})%>
+        <a href="/julekalender-1im"><footer id="foot">Tilbake til kalenderen</footer></a>
+    </div>
+    <footer>
+        <div><span class="footer-info">i</span>
+          <div>Kodet av <a href="/julekalender-1im/AboutMe">Snorre Soknes Forbregd</a><br>
+              Design inspirert av <a href="https://twitter.com/FullStackMaker" target="_blank">@FullStackMaker</a></div>
+        </div>
+      </footer>
+</body>
+
+</html>
